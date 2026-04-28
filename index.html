@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>AuraCV — Premium vCard Resume Template</title>
+        <meta name="description" content="AuraCV is a premium glassmorphic vCard resume template with dark/light mode, portfolio, testimonials and contact form.">
+        <meta name="author" content="AuraCV">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <!-- Background Orbs -->
+        <div class="orb orb--primary"></div>
+        <div class="orb orb--secondary"></div>
+        <div class="orb-vignette"></div>
+        <!-- Mobile Header -->
+        <header class="mobile-header glass">
+            <button class="mobile-header__menu-btn" id="menuBtn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12" />
+                    <line x1="3" y1="6" x2="21" y2="6" />
+                    <line x1="3" y1="18" x2="21" y2="18" />
+                </svg>
+            </button>
+            <span class="mobile-header__title">Kaelen Voss</span>
+            <div style="width:40px"></div>
+        </header>
+        <!-- Mobile Sidebar Overlay -->
+        <div class="sidebar-overlay" id="sidebarOverlay"></div>
+        <aside class="sidebar-mobile glass" id="sidebarMobile">
+            <button class="sidebar-mobile__close glass-card" id="closeSidebar">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18" />
+                    <line x1="6" y1="6" x2="18" y2="18" />
+                </svg>
+            </button>
+            <div class="sidebar__avatar-wrap">
+                <img src="images/profile.jpg" alt="Profile" class="sidebar__avatar">
+            </div>
+            <div>
+                <h1 class="sidebar__name">Kaelen Voss</h1>
+                <p class="sidebar__title">UI/UX Designer & Developer</p>
+            </div>
+            <div class="sidebar__socials">
+                <a href="#" class="sidebar__social-btn glass-card">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z" />
+                        <rect x="2" y="9" width="4" height="12" />
+                        <circle cx="4" cy="4" r="2" />
+                    </svg>
+                </a>
+                <a href="#" class="sidebar__social-btn glass-card">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                    </svg>
+                </a>
+                <a href="#" class="sidebar__social-btn glass-card">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z" />
+                    </svg>
+                </a>
+                <a href="#" class="sidebar__social-btn glass-card">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10" />
+                        <circle cx="12" cy="12" r="4" />
+                        <line x1="21.17" y1="8" x2="12" y2="8" />
+                        <line x1="3.95" y1="6.06" x2="8.54" y2="14" />
+                        <line x1="10.88" y1="21.94" x2="15.46" y2="14" />
+                    </svg>
+                </a>
+            </div>
+            <div class="sidebar__info">
+                <div class="sidebar__info-row">
+                    <span class="sidebar__info-label">Status</span>
+                    <span class="sidebar__info-value">
+                        <span class="status-dot"></span>Available </span>
+                </div>
+                <div class="sidebar__info-row">
+                    <span class="sidebar__info-label">Location</span>
+                    <span class="sidebar__info-value">San Francisco, CA</span>
+                </div>
+                <div class="sidebar__info-row">
+                    <span class="sidebar__info-label">Experience</span>
+                    <span class="sidebar__info-value">8+ Years</span>
+                </div>
+            </div>
+            <button class="sidebar__cv-btn glass-card">Download CV <span>↗</span>
+            </button>
+        </aside>
+        <!-- App Wrapper -->
+        <div class="app-wrapper">
+            <div class="app-layout">
+                <!-- ===== Desktop Sidebar ===== -->
+                <aside class="sidebar glass">
+                    <div class="sidebar__avatar-wrap">
+                        <img src="images/profile.jpg" alt="Kaelen Voss" class="sidebar__avatar">
+                    </div>
+                    <div>
+                        <h1 class="sidebar__name">Kaelen Voss</h1>
+                        <p class="sidebar__title">UI/UX Designer & Developer</p>
+                    </div>
+                    <div class="sidebar__socials">
+                        <a href="#" class="sidebar__social-btn glass-card">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z" />
+                                <rect x="2" y="9" width="4" height="12" />
+                                <circle cx="4" cy="4" r="2" />
+                            </svg>
+                        </a>
+                        <a href="#" class="sidebar__social-btn glass-card">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                            </svg>
+                        </a>
+                        <a href="#" class="sidebar__social-btn glass-card">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="sidebar__social-btn glass-card">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10" />
+                                <circle cx="12" cy="12" r="4" />
+                                <line x1="21.17" y1="8" x2="12" y2="8" />
+                                <line x1="3.95" y1="6.06" x2="8.54" y2="14" />
+                                <line x1="10.88" y1="21.94" x2="15.46" y2="14" />
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="sidebar__info">
+                        <div class="sidebar__info-row">
+                            <span class="sidebar__info-label">Status</span>
+                            <span class="sidebar__info-value">
+                                <span class="status-dot"></span>Available </span>
+                        </div>
+                        <div class="sidebar__info-row">
+                            <span class="sidebar__info-label">Location</span>
+                            <span class="sidebar__info-value">San Francisco, CA</span>
+                        </div>
+                        <div class="sidebar__info-row">
+                            <span class="sidebar__info-label">Experience</span>
+                            <span class="sidebar__info-value">8+ Years</span>
+                        </div>
+                    </div>
+                    <button class="sidebar__cv-btn glass-card">Download CV <span>↗</span>
+                    </button>
+                </aside>
+                <!-- ===== Main Content ===== -->
+                <main class="main-content glass" id="mainContent">
+                    <!-- HOME -->
+                    <section class="section hero" data-section="home">
+                        <p class="hero__label">Welcome to my universe</p>
+                        <h2 class="hero__heading">I craft digital <br>
+                            <span class="hero__gradient">experiences</span> that <br>inspire.
+                        </h2>
+                        <p class="hero__desc">A passionate designer and developer specializing in creating immersive digital products with a focus on aesthetics, usability and performance.</p>
+                    </section>
+                    <!-- ABOUT -->
+                    <section class="section" data-section="about">
+                        <h2 class="section__heading">
+                            <span class="section__icon">◈</span> About Me
+                        </h2>
+                        <p class="about__text">I'm a multidisciplinary designer and developer with 8+ years of experience creating digital products. I believe in the intersection of aesthetics and functionality — where beautiful design meets seamless user experience.</p>
+                        <div class="about__info-grid">
+                            <div class="about__info-item">
+                                <span class="about__info-label">Age</span>
+                                <span class="about__info-value">28</span>
+                            </div>
+                            <div class="about__info-item">
+                                <span class="about__info-label">Residence</span>
+                                <span class="about__info-value">San Francisco, CA</span>
+                            </div>
+                            <div class="about__info-item">
+                                <span class="about__info-label">Freelance</span>
+                                <span class="about__info-value">Available</span>
+                            </div>
+                            <div class="about__info-item">
+                                <span class="about__info-label">Email</span>
+                                <span class="about__info-value">hello@kaelenvoss.com</span>
+                            </div>
+                        </div>
+                        <h3 class="section__heading" style="font-size:1.25rem">What I Do</h3>
+                        <div class="services-grid">
+                            <div class="service-card glass-card">
+                                <div class="service-card__icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="16 18 22 12 16 6" />
+                                        <polyline points="8 6 2 12 8 18" />
+                                    </svg>
+                                </div>
+                                <h4 class="service-card__title">Web Development</h4>
+                                <p class="service-card__desc">Building responsive, performant web applications using modern frameworks and cutting-edge technologies.</p>
+                            </div>
+                            <div class="service-card glass-card">
+                                <div class="service-card__icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 19l7-7 3 3-7 7-3-3z" />
+                                        <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z" />
+                                        <path d="M2 2l7.586 7.586" />
+                                        <circle cx="11" cy="11" r="2" />
+                                    </svg>
+                                </div>
+                                <h4 class="service-card__title">UI/UX Design</h4>
+                                <p class="service-card__desc">Crafting intuitive interfaces with meticulous attention to visual hierarchy, spacing and micro-interactions.</p>
+                            </div>
+                            <div class="service-card glass-card">
+                                <div class="service-card__icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                                    </svg>
+                                </div>
+                                <h4 class="service-card__title">Brand Strategy</h4>
+                                <p class="service-card__desc">Developing cohesive brand identities that resonate with target audiences and drive engagement.</p>
+                            </div>
+                            <div class="service-card glass-card">
+                                <div class="service-card__icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <line x1="18" y1="20" x2="18" y2="10" />
+                                        <line x1="12" y1="20" x2="12" y2="4" />
+                                        <line x1="6" y1="20" x2="6" y2="14" />
+                                    </svg>
+                                </div>
+                                <h4 class="service-card__title">Analytics & SEO</h4>
+                                <p class="service-card__desc">Optimizing digital presence through data-driven insights and search engine optimization strategies.</p>
+                            </div>
+                        </div>
+                    </section>
+                    <!-- TESTIMONIALS -->
+                    <section class="section" data-section="testimonials">
+                        <h2 class="section__heading">
+                            <span class="section__icon">❝</span> Testimonials
+                        </h2>
+                        <div class="testimonial-card glass-card">
+                            <div class="testimonial-card__glow"></div>
+                            <div class="testimonial-slide active">
+                                <div class="stars">
+                                    <span class="star">
+                                        <svg viewBox="0 0 24 24">
+                                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                        </svg>
+                                    </span>
+                                    <span class="star">
+                                        <svg viewBox="0 0 24 24">
+                                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                        </svg>
+                                    </span>
+                                    <span class="star">
+                                        <svg viewBox="0 0 24 24">
+                                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                        </svg>
+                                    </span>
+                                    <span class="star">
+                                        <svg viewBox="0 0 24 24">
+                                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                        </svg>
+                                    </span>
+                                    <span class="star">
+                                        <svg viewBox="0 0 24 24">
+                                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                        </svg>
+                                    </span>
+                                </div>
+                                <p class="testimonial__quote">"Kaelen transformed our entire digital presence. His attention to detail and creative vision exceeded every expectation. 40% increase in user engagement."</p>
+                                <div class="testimonial__author">
+                                    <img src="https://picsum.photos/100/100?random=20" alt="" class="testimonial__avatar">
+                                    <div>
+                                        <p class="testimonial__name">Sarah Chen</p>
+                                        <p class="testimonial__role">CEO, Nexus Labs</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="testimonial-slide">
+                                <div class="stars">
+                                    <span class="star">
+                                        <svg viewBox="0 0 24 24">
+                                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                        </svg>
+                                    </span>
+                                    <span class="star">
+                                        <svg viewBox="0 0 24 24">
+                                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                        </svg>
+                                    </span>
+                                    <span class="star">
+                                        <svg viewBox="0 0 24 24">
+                                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                        </svg>
+                                    </span>
+                                    <span class="star">
+                                        <svg viewBox="0 0 24 24">
+                                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                        </svg>
+                                    </span>
+                                    <span class="star">
+                                        <svg viewBox="0 0 24 24">
+                                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                        </svg>
+                                    </span>
+                                </div>
+                                <p class="testimonial__quote">"Working with Kaelen was a game-changer for our product. He brought a level of sophistication to our UI that we didn't think was possible within our timeline."</p>
+                                <div class="testimonial__author">
+                                    <img src="https://picsum.photos/100/100?random=21" alt="" class="testimonial__avatar">
+                                    <div>
+                                        <p class="testimonial__name">Marcus Rivera</p>
+                                        <p class="testimonial__role">Product Lead, Vertex</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="testimonial-slide">
+                                <div class="stars">
+                                    <span class="star">
+                                        <svg viewBox="0 0 24 24">
+                                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                        </svg>
+                                    </span>
+                                    <span class="star">
+                                        <svg viewBox="0 0 24 24">
+                                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                        </svg>
+                                    </span>
+                                    <span class="star">
+                                        <svg viewBox="0 0 24 24">
+                                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                        </svg>
+                                    </span>
+                                    <span class="star">
+                                        <svg viewBox="0 0 24 24">
+                                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                        </svg>
+                                    </span>
+                                    <span class="star">
+                                        <svg viewBox="0 0 24 24">
+                                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                        </svg>
+                                    </span>
+                                </div>
+                                <p class="testimonial__quote">"Exceptional talent. Kaelen doesn't just design interfaces — he crafts experiences. Our conversion rate jumped 28% after his redesign. Highly recommend."</p>
+                                <div class="testimonial__author">
+                                    <img src="https://picsum.photos/100/100?random=22" alt="" class="testimonial__avatar">
+                                    <div>
+                                        <p class="testimonial__name">Elena Volkov</p>
+                                        <p class="testimonial__role">Founder, Prism Studio</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="testimonial-nav">
+                                <button class="testimonial-nav__btn glass-card" id="testimonialPrev">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="15 18 9 12 15 6" />
+                                    </svg>
+                                </button>
+                                <div class="testimonial-dots">
+                                    <button class="testimonial-dot active"></button>
+                                    <button class="testimonial-dot"></button>
+                                    <button class="testimonial-dot"></button>
+                                </div>
+                                <button class="testimonial-nav__btn glass-card" id="testimonialNext">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="9 18 15 12 9 6" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </section>
+                    <!-- RESUME -->
+                    <section class="section" data-section="resume">
+                        <h2 class="section__heading">
+                            <span class="section__icon" style="color:var(--primary);opacity:0.7">⎔</span> Resume
+                        </h2>
+                        <h3 class="resume__sub-heading">Experience</h3>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-dot timeline-dot--active"></div>
+                                <span class="timeline-item__period timeline-item__period--active">2022 — Present</span>
+                                <h4 class="timeline-item__title">Senior UI Engineer <span class="timeline-item__company">· Nexus Interactive</span>
+                                </h4>
+                                <p class="timeline-item__desc">Leading the design systems team, building scalable component libraries and establishing visual standards across 12 product lines.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot timeline-dot--inactive"></div>
+                                <span class="timeline-item__period timeline-item__period--inactive">2019 — 2022</span>
+                                <h4 class="timeline-item__title">Frontend Developer <span class="timeline-item__company">· Vertex Studios</span>
+                                </h4>
+                                <p class="timeline-item__desc">Engineered high-performance React applications for enterprise clients, focusing on data visualization and real-time dashboards.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot timeline-dot--inactive"></div>
+                                <span class="timeline-item__period timeline-item__period--inactive">2017 — 2019</span>
+                                <h4 class="timeline-item__title">UI/UX Designer <span class="timeline-item__company">· Prism Agency</span>
+                                </h4>
+                                <p class="timeline-item__desc">Designed end-to-end digital experiences for startups and Fortune 500 companies, increasing conversion rates by 34%.</p>
+                            </div>
+                        </div>
+                        <h3 class="resume__sub-heading">Education</h3>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-dot timeline-dot--inactive"></div>
+                                <span class="timeline-item__period timeline-item__period--inactive">2013 — 2017</span>
+                                <h4 class="timeline-item__title">B.Sc. Computer Science <span class="timeline-item__company">· Stanford University</span>
+                                </h4>
+                                <p class="timeline-item__desc">Specialized in Human-Computer Interaction and Visual Computing. Dean's List all 8 semesters.</p>
+                            </div>
+                        </div>
+                        <h3 class="resume__sub-heading">Skills</h3>
+                        <div class="skills-grid">
+                            <div>
+                                <div class="skill__header">
+                                    <span class="skill__name">React / Next.js</span>
+                                    <span class="skill__pct">95%</span>
+                                </div>
+                                <div class="skill__bar">
+                                    <div class="skill__fill" data-level="95"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="skill__header">
+                                    <span class="skill__name">TypeScript</span>
+                                    <span class="skill__pct">90%</span>
+                                </div>
+                                <div class="skill__bar">
+                                    <div class="skill__fill" data-level="90"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="skill__header">
+                                    <span class="skill__name">UI/UX Design</span>
+                                    <span class="skill__pct">92%</span>
+                                </div>
+                                <div class="skill__bar">
+                                    <div class="skill__fill" data-level="92"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="skill__header">
+                                    <span class="skill__name">Figma / Adobe Suite</span>
+                                    <span class="skill__pct">88%</span>
+                                </div>
+                                <div class="skill__bar">
+                                    <div class="skill__fill" data-level="88"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="skill__header">
+                                    <span class="skill__name">Three.js / WebGL</span>
+                                    <span class="skill__pct">75%</span>
+                                </div>
+                                <div class="skill__bar">
+                                    <div class="skill__fill" data-level="75"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="skill__header">
+                                    <span class="skill__name">Node.js</span>
+                                    <span class="skill__pct">82%</span>
+                                </div>
+                                <div class="skill__bar">
+                                    <div class="skill__fill" data-level="82"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <!-- PORTFOLIO -->
+                    <!-- <section class="section" data-section="portfolio">
+                        <h2 class="section__heading">
+                            <span class="section__icon">⊞</span> Portfolio
+                        </h2>
+                        <div class="portfolio-filters">
+                            <button class="portfolio-filter active" data-filter="all">All</button>
+                            <button class="portfolio-filter" data-filter="web">Web Design</button>
+                            <button class="portfolio-filter" data-filter="app">App Design</button>
+                            <button class="portfolio-filter" data-filter="brand">Branding</button>
+                        </div>
+                        <div class="portfolio-grid">
+                            <div class="portfolio-card glass-card" data-category="web">
+                                <div class="portfolio-card__img-wrap">
+                                    <img src="images/p1.jpg" alt="Nebula Dashboard" class="portfolio-card__img">
+                                    <div class="portfolio-card__overlay">
+                                        <span class="portfolio-card__link">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                                <polyline points="15 3 21 3 21 9" />
+                                                <line x1="10" y1="14" x2="21" y2="3" />
+                                            </svg>
+                                        </span>
+                                    </div>
+                                </div>
+                                <div class="portfolio-card__body">
+                                    <p class="portfolio-card__cat">Web Design</p>
+                                    <div class="portfolio-card__title">Nebula Dashboard</div>
+                                </div>
+                            </div>
+                            <div class="portfolio-card glass-card" data-category="app">
+                                <div class="portfolio-card__img-wrap">
+                                    <img src="images/p2.jpg" alt="Pulse Mobile App" class="portfolio-card__img">
+                                    <div class="portfolio-card__overlay">
+                                        <span class="portfolio-card__link">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                                <polyline points="15 3 21 3 21 9" />
+                                                <line x1="10" y1="14" x2="21" y2="3" />
+                                            </svg>
+                                        </span>
+                                    </div>
+                                </div>
+                                <div class="portfolio-card__body">
+                                    <p class="portfolio-card__cat">App Design</p>
+                                    <div class="portfolio-card__title">Pulse Mobile App</div>
+                                </div>
+                            </div>
+                            <div class="portfolio-card glass-card" data-category="brand">
+                                <div class="portfolio-card__img-wrap">
+                                    <img src="images/p3.jpg" alt="Onyx Brand Identity" class="portfolio-card__img">
+                                    <div class="portfolio-card__overlay">
+                                        <span class="portfolio-card__link">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                                <polyline points="15 3 21 3 21 9" />
+                                                <line x1="10" y1="14" x2="21" y2="3" />
+                                            </svg>
+                                        </span>
+                                    </div>
+                                </div>
+                                <div class="portfolio-card__body">
+                                    <p class="portfolio-card__cat">Branding</p>
+                                    <div class="portfolio-card__title">Onyx Brand Identity</div>
+                                </div>
+                            </div>
+                            <div class="portfolio-card glass-card" data-category="web">
+                                <div class="portfolio-card__img-wrap">
+                                    <img src="images/p4.jpg" alt="Aurora E-Commerce" class="portfolio-card__img">
+                                    <div class="portfolio-card__overlay">
+                                        <span class="portfolio-card__link">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                                <polyline points="15 3 21 3 21 9" />
+                                                <line x1="10" y1="14" x2="21" y2="3" />
+                                            </svg>
+                                        </span>
+                                    </div>
+                                </div>
+                                <div class="portfolio-card__body">
+                                    <p class="portfolio-card__cat">Web Design</p>
+                                    <div class="portfolio-card__title">Aurora E-Commerce</div>
+                                </div>
+                            </div>
+                            <div class="portfolio-card glass-card" data-category="app">
+                                <div class="portfolio-card__img-wrap">
+                                    <img src="images/p5.jpg" alt="Zenith Fitness App" class="portfolio-card__img">
+                                    <div class="portfolio-card__overlay">
+                                        <span class="portfolio-card__link">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                                <polyline points="15 3 21 3 21 9" />
+                                                <line x1="10" y1="14" x2="21" y2="3" />
+                                            </svg>
+                                        </span>
+                                    </div>
+                                </div>
+                                <div class="portfolio-card__body">
+                                    <p class="portfolio-card__cat">App Design</p>
+                                    <div class="portfolio-card__title">Zenith Fitness App</div>
+                                </div>
+                            </div>
+                            <div class="portfolio-card glass-card" data-category="brand">
+                                <div class="portfolio-card__img-wrap">
+                                    <img src="images/p6.jpg" alt="Vertex Rebrand" class="portfolio-card__img">
+                                    <div class="portfolio-card__overlay">
+                                        <span class="portfolio-card__link">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                                <polyline points="15 3 21 3 21 9" />
+                                                <line x1="10" y1="14" x2="21" y2="3" />
+                                            </svg>
+                                        </span>
+                                    </div>
+                                </div>
+                                <div class="portfolio-card__body">
+                                    <p class="portfolio-card__cat">Branding</p>
+                                    <div class="portfolio-card__title">Vertex Rebrand</div>
+                                </div>
+                            </div>
+                        </div>
+                    </section> -->
+                    <!-- CONTACT -->
+                    <section class="section" data-section="contact">
+                        <h2 class="section__heading">
+                            <span class="section__icon" style="color:var(--primary);opacity:0.7">✉</span> Contact
+                        </h2>
+                        <p class="about__text" style="margin-bottom:2.5rem">Have a project in mind? Let's build something extraordinary together.</p>
+                        <div class="contact-layout">
+                            <form class="contact-form" onsubmit="event.preventDefault()">
+                                <div class="contact-form__row">
+                                    <input type="text" placeholder="Your Name" required>
+                                    <input type="email" placeholder="Your Email" required>
+                                </div>
+                                <input type="text" placeholder="Subject">
+                                <textarea rows="5" placeholder="Your Message"></textarea>
+                                <button type="submit" class="contact-form__submit">Send Message <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <line x1="22" y1="2" x2="11" y2="13" />
+                                        <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                                    </svg>
+                                </button>
+                            </form>
+                            <div class="contact-info">
+                                <div class="contact-info-card glass-card">
+                                    <div class="contact-info-card__icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                            <circle cx="12" cy="10" r="3" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <p class="contact-info-card__label">Location</p>
+                                        <p class="contact-info-card__value">San Francisco, CA</p>
+                                    </div>
+                                </div>
+                                <div class="contact-info-card glass-card">
+                                    <div class="contact-info-card__icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <p class="contact-info-card__label">Phone</p>
+                                        <p class="contact-info-card__value">+1 (415) 555-0132</p>
+                                    </div>
+                                </div>
+                                <div class="contact-info-card glass-card">
+                                    <div class="contact-info-card__icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                            <polyline points="22,6 12,13 2,6" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <p class="contact-info-card__label">Email</p>
+                                        <p class="contact-info-card__value">hello@kaelenvoss.com</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </main>
+                <!-- ===== Right Side Navigation (Desktop) ===== -->
+                <nav class="side-nav glass">
+                    <button class="side-nav__btn active" data-nav="home">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                            <polyline points="9 22 9 12 15 12 15 22" />
+                        </svg>
+                        <span class="side-nav__tooltip">Home</span>
+                    </button>
+                    <button class="side-nav__btn" data-nav="about">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                            <circle cx="12" cy="7" r="4" />
+                        </svg>
+                        <span class="side-nav__tooltip">About</span>
+                    </button>
+                    <button class="side-nav__btn" data-nav="testimonials">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                        </svg>
+                        <span class="side-nav__tooltip">Reviews</span>
+                    </button>
+                    <button class="side-nav__btn" data-nav="resume">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
+                            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+                        </svg>
+                        <span class="side-nav__tooltip">Resume</span>
+                    </button>
+                    <!-- <button class="side-nav__btn" data-nav="portfolio">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="7" height="7" />
+                            <rect x="14" y="3" width="7" height="7" />
+                            <rect x="14" y="14" width="7" height="7" />
+                            <rect x="3" y="14" width="7" height="7" />
+                        </svg>
+                        <span class="side-nav__tooltip">Work</span>
+                    </button> -->
+                    <button class="side-nav__btn" data-nav="contact">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                        <span class="side-nav__tooltip">Contact</span>
+                    </button>
+                </nav>
+            </div>
+            <!-- .app-layout -->
+        </div>
+        <!-- .app-wrapper -->
+        <!-- Bottom Navigation (Mobile) -->
+        <nav class="bottom-nav glass">
+            <div class="bottom-nav__inner">
+                <button class="bottom-nav__btn active" data-nav="home">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                        <polyline points="9 22 9 12 15 12 15 22" />
+                    </svg>Home </button>
+                <button class="bottom-nav__btn" data-nav="about">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                        <circle cx="12" cy="7" r="4" />
+                    </svg>About </button>
+                <button class="bottom-nav__btn" data-nav="resume">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
+                        <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+                    </svg>Resume </button>
+                <!-- <button class="bottom-nav__btn" data-nav="portfolio">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="7" height="7" />
+                        <rect x="14" y="3" width="7" height="7" />
+                        <rect x="14" y="14" width="7" height="7" />
+                        <rect x="3" y="14" width="7" height="7" />
+                    </svg>Work </button> -->
+                <button class="bottom-nav__btn" data-nav="contact">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                        <polyline points="22,6 12,13 2,6" />
+                    </svg>Contact </button>
+            </div>
+        </nav>
+        <script src="js/main.js"></script>
+    </body>
+</html>
